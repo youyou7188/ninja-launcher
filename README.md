@@ -1,6 +1,6 @@
 # Ninja Launcher
 
-A home screen launcher for Android with four looks: HUD, Standard, Retro PC and Star Chart.
+A home screen launcher for Android with five looks: Ninja, HUD, Standard, Retro PC and Star Chart.
 
 This page is for support and the privacy policy. The source code is not published here.
 
@@ -13,7 +13,7 @@ Weather data: [MET Norway](https://api.met.no/) (CC BY 4.0), adapted for display
 
 ## 日本語
 
-Android用のホームアプリです。見た目は、HUD・スタンダード・レトロPC・星図の4種類です。
+Android用のホームアプリです。見た目は、忍者・HUD・スタンダード・レトロPC・星図の5種類です。
 
 ここは、お問い合わせとプライバシーポリシーのページです。アプリのソースコードは公開していません。
 
