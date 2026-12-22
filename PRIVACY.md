@@ -1,6 +1,6 @@
 # 忍者ランチャー プライバシーポリシー
 
-最終更新日：2026年12月22日
+最終更新日：2026年12月23日
 
 [English version below](#english)
 
@@ -32,7 +32,7 @@
 |---|---|---|
 | Frankfurter（api.frankfurter.dev） | 為替レート | 通貨の種類 |
 | exchange-api（cdn.jsdelivr.net） | 金・プラチナ・暗号資産の価格 | なし（共通のデータを取得） |
-| ノルウェー気象局（api.met.no） | 天気予報 | 選んだ都市の緯度・経度 |
+| ノルウェー気象局（api.met.no） | 天気予報 | 選んだ都市（はじめは東京、またはスマホの時間帯の代表の都市）の緯度・経度 |
 | Androidの位置検索（Geocoder） | 天気の都市を名前で探すとき | 入力した都市名 |
 | Twelve Data（api.twelvedata.com） | 株価（利用者が自分のAPIキーを入力した場合のみ） | 銘柄の記号と利用者のAPIキー |
 
@@ -81,7 +81,7 @@ The app connects to the services below only to show information cards. It sends 
 |---|---|---|
 | Frankfurter (api.frankfurter.dev) | Exchange rates | Currency codes |
 | exchange-api (cdn.jsdelivr.net) | Gold, platinum and crypto prices | None (shared data) |
-| MET Norway (api.met.no) | Weather forecast | Latitude and longitude of the chosen city |
+| MET Norway (api.met.no) | Weather forecast | Latitude and longitude of the chosen city (at first, Tokyo or the main city of your phone's time zone) |
 | Android Geocoder | Searching for a city by name | The city name you type |
 | Twelve Data (api.twelvedata.com) | Stock prices (only if you enter your own API key) | Ticker symbol and your API key |
 
