@@ -20,6 +20,7 @@
 | ホームの配置・設定 | ホーム画面を前回と同じ状態で表示するため（端末内に保存） |
 | カレンダーの予定（許可した場合のみ） | 予定カード・カレンダーカードへの表示。編集は行いません |
 | 通知の件数と、再生中の曲の情報（「通知へのアクセス」を許可した場合のみ） | アイコンへの未読件数の表示、音楽カードへの曲名・アーティスト・ジャケット画像の表示。通知の本文や送信者は読み取りません |
+| 引き継ぎで選んだ画像（「前のホーム画面を引き継ぐ」で、利用者がスクリーンショットを選んだ場合のみ） | 写っているアプリを見分けて、同じ場所に並べるため。引き継ぎで選んだ画像はスマホの中だけで確認し、保存も送信もしません |
 | 不具合の記録 | アプリが停止したときの原因調査のため。端末内にのみ保存し、利用者が自分でコピーしない限り外部に出ません |
 
 ### 3. ユーザー補助（アクセシビリティ）機能の利用
@@ -69,6 +70,7 @@ The following is read and stored on your device only to provide the app's featur
 | Home layout and settings | Restoring your home screen (stored on the device) |
 | Calendar events (only if you grant access) | Showing events on the agenda and calendar cards. The app never edits your calendar |
 | Notification counts and now-playing information (only if you grant Notification access) | Showing unread badges on icons, and the song title, artist and artwork on the music card. Notification text and senders are never read |
+| Pictures you choose for “Bring over my old home screen” (only if you pick screenshots) | Recognizing the apps shown and placing them in the same positions. The pictures are checked only on your phone, and are never saved or sent |
 | Crash log | Investigating crashes. Stored on the device only, and never leaves it unless you copy it yourself |
 
 ### 3. Accessibility service
