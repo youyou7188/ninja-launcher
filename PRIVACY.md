@@ -18,7 +18,7 @@
 |---|---|
 | インストール済みのアプリの一覧 | ホーム画面・アプリ一覧への表示、検索、フォルダへの自動の振り分け |
 | ホームの配置・設定 | ホーム画面を前回と同じ状態で表示するため（端末内に保存） |
-| カレンダーの予定（許可した場合のみ） | 予定カード・カレンダーカードへの表示。編集は行いません |
+| カレンダーの予定（許可した場合のみ） | 予定カード・カレンダーカードと、時計の下の「次の予定」への表示。編集は行いません |
 | 通知の件数と、再生中の曲の情報（「通知へのアクセス」を許可した場合のみ） | アイコンへの未読件数の表示、音楽カードへの曲名・アーティスト・ジャケット画像の表示。通知の本文や送信者は読み取りません |
 | 引き継ぎで選んだ画像（「前のホーム画面を引き継ぐ」で、利用者がスクリーンショットを選んだ場合のみ） | 写っているアプリを見分けて、同じ場所に並べるため。引き継ぎで選んだ画像はスマホの中だけで確認し、保存も送信もしません |
 | 不具合の記録 | アプリが停止したときの原因調査のため。端末内にのみ保存し、利用者が自分でコピーしない限り外部に出ません |
@@ -32,7 +32,7 @@
 | サービス | 用途 | 送信する内容 |
 |---|---|---|
 | Frankfurter（api.frankfurter.dev） | 為替レート | 通貨の種類 |
-| exchange-api（cdn.jsdelivr.net） | 金・プラチナ・暗号資産の価格 | なし（共通のデータを取得） |
+| exchange-api（cdn.jsdelivr.net） | 金・銀・プラチナなどの価格 | なし（共通のデータを取得） |
 | ノルウェー気象局（api.met.no） | 天気予報 | 選んだ都市（はじめは東京、またはスマホの時間帯の代表の都市）の緯度・経度 |
 | Androidの位置検索（Geocoder） | 天気の都市を名前で探すとき | 入力した都市名 |
 | Twelve Data（api.twelvedata.com） | 株価（利用者が自分のAPIキーを入力した場合のみ） | 銘柄の記号と利用者のAPIキー |
@@ -68,7 +68,7 @@ The following is read and stored on your device only to provide the app's featur
 |---|---|
 | List of installed apps | Showing apps on the home screen and in the app drawer, search, and sorting apps into folders |
 | Home layout and settings | Restoring your home screen (stored on the device) |
-| Calendar events (only if you grant access) | Showing events on the agenda and calendar cards. The app never edits your calendar |
+| Calendar events (only if you grant access) | Showing events on the agenda and calendar cards, and your next event under the clock. The app never edits your calendar |
 | Notification counts and now-playing information (only if you grant Notification access) | Showing unread badges on icons, and the song title, artist and artwork on the music card. Notification text and senders are never read |
 | Pictures you choose for “Bring over my old home screen” (only if you pick screenshots) | Recognizing the apps shown and placing them in the same positions. The pictures are checked only on your phone, and are never saved or sent |
 | Crash log | Investigating crashes. Stored on the device only, and never leaves it unless you copy it yourself |
@@ -82,7 +82,7 @@ The app connects to the services below only to show information cards. It sends 
 | Service | Used for | Data sent |
 |---|---|---|
 | Frankfurter (api.frankfurter.dev) | Exchange rates | Currency codes |
-| exchange-api (cdn.jsdelivr.net) | Gold, platinum and crypto prices | None (shared data) |
+| exchange-api (cdn.jsdelivr.net) | Prices of gold, silver, platinum and other metals | None (shared data) |
 | MET Norway (api.met.no) | Weather forecast | Latitude and longitude of the chosen city (at first, Tokyo or the main city of your phone's time zone) |
 | Android Geocoder | Searching for a city by name | The city name you type |
 | Twelve Data (api.twelvedata.com) | Stock prices (only if you enter your own API key) | Ticker symbol and your API key |
